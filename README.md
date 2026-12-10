@@ -6,7 +6,7 @@ Software engineering student at McGill (B.Eng. Co-op, 2025–2029). Over two co-
 - Looking for: Summer 2027 internship in AI or energy, Montréal
 - Languages: English, French, Russian
 
-[LinkedIn](https://www.linkedin.com/in/alexandre-dmitriev) · alexandre.dmitriev@mail.mcgill.ca
+[LinkedIn](https://www.linkedin.com/in/alexandre-dmitriev)
 
 ## Table of contents
 
